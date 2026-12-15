@@ -1,0 +1,58 @@
+<?php
+
+// Magyar validációs üzenetek (a Boardly által használt szabályokhoz).
+
+return [
+    'array' => 'A(z) :attribute csak lista lehet.',
+    'boolean' => 'A(z) :attribute értéke igaz vagy hamis lehet.',
+    'confirmed' => 'A(z) :attribute megerősítése nem egyezik.',
+    'date' => 'A(z) :attribute nem érvényes dátum.',
+    'email' => 'A(z) :attribute nem érvényes e-mail-cím.',
+    'exists' => 'A kiválasztott :attribute nem létezik.',
+    'in' => 'A kiválasztott :attribute érvénytelen.',
+    'integer' => 'A(z) :attribute csak egész szám lehet.',
+    'max' => [
+        'numeric' => 'A(z) :attribute legfeljebb :max lehet.',
+        'string' => 'A(z) :attribute legfeljebb :max karakter lehet.',
+        'array' => 'A(z) :attribute legfeljebb :max elemet tartalmazhat.',
+        'file' => 'A(z) :attribute legfeljebb :max kilobájt lehet.',
+    ],
+    'min' => [
+        'numeric' => 'A(z) :attribute legalább :min legyen.',
+        'string' => 'A(z) :attribute legalább :min karakter legyen.',
+        'array' => 'A(z) :attribute legalább :min elemet tartalmazzon.',
+        'file' => 'A(z) :attribute legalább :min kilobájt legyen.',
+    ],
+    'regex' => 'A(z) :attribute formátuma érvénytelen.',
+    'required' => 'A(z) :attribute megadása kötelező.',
+    'string' => 'A(z) :attribute csak szöveg lehet.',
+    'unique' => 'Ez a(z) :attribute már foglalt.',
+
+    'attributes' => [
+        'anonymize' => 'anonimizálás',
+        'archived' => 'archivált állapot',
+        'assignee_ids' => 'felelősök',
+        'assignee_ids.*' => 'felelős',
+        'body' => 'hozzászólás',
+        'color' => 'szín',
+        'column_id' => 'oszlop',
+        'column_ids' => 'oszlopok',
+        'current_password' => 'jelenlegi jelszó',
+        'description' => 'leírás',
+        'due_date' => 'határidő',
+        'email' => 'e-mail-cím',
+        'full_name' => 'teljes név',
+        'is_active' => 'aktív állapot',
+        'is_done' => 'kész oszlop',
+        'label_ids' => 'címkék',
+        'label_ids.*' => 'címke',
+        'name' => 'név',
+        'password' => 'jelszó',
+        'position' => 'pozíció',
+        'priority' => 'prioritás',
+        'role' => 'szerepkör',
+        'theme' => 'téma',
+        'title' => 'cím',
+        'username' => 'felhasználónév',
+    ],
+];

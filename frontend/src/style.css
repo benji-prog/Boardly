@@ -1,0 +1,101 @@
+/* Boardly – globális stílusok. A színek a logóból származnak. */
+:root {
+  --navy: #000078;
+  --navy-600: #1a1a8c;
+  --tan: #c4996c;
+  --tan-100: #f4ede5;
+  --yellow: #ffdf4f;
+  --green: #6ee7b7;
+  --blue: #93c5fd;
+
+  --bg: #f7f5f2;
+  --surface: #ffffff;
+  --surface-2: #efebe6;
+  --text: #1c1c28;
+  --muted: #6b6b7b;
+  --border: #e2ddd6;
+  --primary: var(--navy);
+  --primary-text: #ffffff;
+  --danger: #c0392b;
+  --focus: #4f46e5;
+  --shadow: 0 1px 2px rgba(20, 20, 50, .06), 0 2px 8px rgba(20, 20, 50, .06);
+  --radius: 10px;
+  --header-h: 60px;
+
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12121c;
+    --surface: #1c1c2a;
+    --surface-2: #262636;
+    --text: #ececf3;
+    --muted: #a3a3b5;
+    --border: #34344a;
+    --primary: #8f8fff;
+    --primary-text: #0b0b20;
+    --tan-100: #2b241d;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12121c;
+  --surface: #1c1c2a;
+  --surface-2: #262636;
+  --text: #ececf3;
+  --muted: #a3a3b5;
+  --border: #34344a;
+  --primary: #8f8fff;
+  --primary-text: #0b0b20;
+  --tan-100: #2b241d;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: var(--primary); }
+h1, h2, h3 { line-height: 1.2; margin: 0; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Gombok */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  height: 38px; padding: 0 1rem; border-radius: 8px; border: 1px solid transparent;
+  font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer; text-decoration: none;
+  background: var(--primary); color: var(--primary-text); transition: filter .15s, background .15s;
+}
+.btn:hover { filter: brightness(1.12); }
+.btn:disabled { opacity: .55; cursor: default; filter: none; }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { background: var(--surface-2); filter: none; }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-sm { height: 32px; padding: 0 .75rem; font-size: .85rem; }
+.icon-btn {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 8px;
+  border: 0; background: transparent; color: inherit; cursor: pointer;
+}
+.icon-btn:hover { background: var(--surface-2); }
+
+/* Űrlapok */
+.field { display: grid; gap: .3rem; margin-bottom: .9rem; }
+.field label { font-size: .85rem; font-weight: 600; }
+.input, select.input, textarea.input {
+  width: 100%; padding: .55rem .7rem; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font: inherit;
+}
+textarea.input { resize: vertical; min-height: 80px; }
+.input:focus { outline: 2px solid var(--focus); outline-offset: 0; border-color: transparent; }
+.error { color: var(--danger); font-size: .82rem; }
+.muted { color: var(--muted); }
+
+.card-surface { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
