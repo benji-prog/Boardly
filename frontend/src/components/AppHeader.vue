@@ -107,12 +107,13 @@ onBeforeUnmount(() => {
 <style scoped>
 .app-header {
   position: sticky; top: 0; z-index: 30; height: var(--header-h);
-  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .75rem;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .75rem;
   padding: 0 16px; background: var(--surface); border-bottom: 1px solid var(--border);
 }
+.menu { justify-self: start; }
 .brand { justify-self: center; display: flex; align-items: center; }
+.actions { display: flex; align-items: center; gap: .5rem; justify-self: end; }
 .brand img { height: 34px; width: auto; }
-.actions { display: flex; align-items: center; gap: .5rem; }
 .profile { position: relative; }
 .lang { display: flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
 .lang button { border: 0; background: none; color: var(--text); padding: .3rem .5rem; font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer; }
